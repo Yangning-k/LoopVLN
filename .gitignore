@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+__MACOSX/
+*.zip
+*.log
+*.tmp
+/assets/realworld/*.mp4
+/assets/realworld/*.mov
+/assets/realworld/*.mkv
+/papers/
